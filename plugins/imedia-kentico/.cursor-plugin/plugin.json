@@ -1,0 +1,12 @@
+{
+  "name": "imedia-kentico",
+  "version": "1.0.0",
+  "description": "Add the iMedia.Security.NonceCSP package to an ASP.NET Core Xperience host and wire per-request Content-Security-Policy nonces",
+  "author": {
+    "name": "iMedia"
+  },
+  "homepage": "https://github.com/imediainc/xperience-by-kentico-kenticopilot/tree/main/plugins/imedia-kentico",
+  "repository": "https://github.com/imediainc/xperience-by-kentico-kenticopilot",
+  "license": "MIT",
+  "keywords": ["kentico", "xperience", "imedia", "csp", "nonce", "content-security-policy", "security", "cms"]
+}

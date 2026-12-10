@@ -2,7 +2,7 @@
   "name": "xperience-by-kentico-kenticopilot",
   "metadata": {
     "description": "Agent plugins that teach AI coding assistants how to build, migrate, and maintain Xperience by Kentico projects",
-    "version": "2.0.2",
+    "version": "2.1.0",
     "pluginRoot": "./plugins"
   },
   "owner": {
@@ -61,6 +61,19 @@
       "repository": "https://github.com/Kentico/xperience-by-kentico-kenticopilot",
       "license": "MIT",
       "keywords": ["kentico", "xperience", "ci/cd", "continuous-deployment", "deployment", "update", "repository-config", "project-lifecycle", "cms"]
+    },
+    {
+      "name": "imedia-kentico",
+      "source": "./imedia-kentico",
+      "description": "Add the iMedia.Security.NonceCSP package to an ASP.NET Core Xperience host and wire per-request Content-Security-Policy nonces",
+      "version": "1.0.0",
+      "author": {
+        "name": "iMedia"
+      },
+      "homepage": "https://github.com/imediainc/xperience-by-kentico-kenticopilot/tree/main/plugins/imedia-kentico",
+      "repository": "https://github.com/imediainc/xperience-by-kentico-kenticopilot",
+      "license": "MIT",
+      "keywords": ["kentico", "xperience", "imedia", "csp", "nonce", "content-security-policy", "security", "cms"]
     }
   ]
 }
